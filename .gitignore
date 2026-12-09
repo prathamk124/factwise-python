@@ -1,0 +1,20 @@
+# Virtual environment
+venv/
+.env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Django database
+db.sqlite3
+
+# Assignment JSON database files
+db/*.json
+
+# Git and editor files
+.vscode/
+
+# Keep output directory but ignore generated reports
+out/*
+!out/.gitkeep
